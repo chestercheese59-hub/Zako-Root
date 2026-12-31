@@ -1,30 +1,14 @@
 <div align="center">
 
-<!-- Animated Wave Banner -->
-<img src="https://vercel.app" width="100%" alt="VR-Rooter Banner" />
-
-<br />
-
 <img src="Assets/ic_launcher.png" alt="VR-Rooter Logo" width="170" />
 
-<br /><br />
+# VR-Rooter
 
-<!-- Animated Typing Subtitle -->
-<a href="../../releases">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</a>
-
-<br />
-
-<!-- Quick-Action Buttons -->
-[![Releases](https://shields.io)](../../releases)
-[![Setup Guide](https://shields.io)](#-first-time-setup-guide)
-[![How It Works](https://shields.io)](#-how-it-works)
-[![Troubleshooting](https://shields.io)](#-troubleshooting)
+**Meta Quest 3 / 3S & 2 Rooting Tool**
 
 </div>
 
-<img src="https://vercel.app" width="100%" />
+---
 
 ## 📑 Table of Contents
 
@@ -157,6 +141,3 @@ To update to a newer version of **VR-Rooter**:
 
 1. Download the newest release from the [Releases](../../releases) tab.
 2. Sideload the new APK over your existing installation using **Mobile VR Station** (or SideQuest/ADB).
-
-<!-- Animated Footer Wave -->
-<img src="https://vercel.app" width="100%" alt="Footer" />
