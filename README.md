@@ -14,7 +14,6 @@
 <p>
   <a href="#-quick-start">Quick Start</a> •
   <a href="#-architecture">Architecture</a> •
-  <a href="#-advanced-adb-installation">ADB Setup</a> •
   <a href="#-recovery--unrooting">Recovery</a> •
   <a href="#-troubleshooting">Troubleshooting</a>
 </p>
@@ -36,7 +35,6 @@
 - [Supported Hardware](#-supported-hardware)
 - [Prerequisites](#-prerequisites)
 - [Quick Start (Standalone / No PC)](#-quick-start)
-- [Advanced ADB Installation](#-advanced-adb-installation)
 - [Architecture](#-architecture)
 - [Recovery & Unrooting](#-recovery--unrooting)
 - [Operational Guidelines](#-operational-guidelines)
@@ -107,23 +105,6 @@ Navigate to the [Releases](../../releases/latest) page from your Quest browser a
 2. Launch **Zako-Root**.
 3. Wait for pre-flight checks to pass, then follow the on-screen prompts to complete the process.
 4. **Do not** press the power button or put the headset to sleep while operations are running.
-
----
-
-## 💻 Advanced ADB Installation
-
-If you prefer installing and inspecting logs over a PC connection:
-
-```bash
-# Verify headset is recognized
-adb devices
-
-# Install Zako-Root (replace path with your downloaded APK)
-adb install -r path/to/Zako-Root.apk
-
-# Optional: monitor live execution logs during launch
-adb logcat -s ZakoRoot:* *:E
-```
 
 ---
 
@@ -228,5 +209,5 @@ To upgrade to a newer build:
 
 ## 📄 License & Credits
 
-- Maintained by **justgillax** — report bugs or request features via [GitHub Issues](../../issues).
+- Maintained by **justarandomsaudiguy** — report bugs or request features via [GitHub Issues](../../issues).
 - If you redistribute or reference this tool, please link back to the official repository rather than re-hosting APKs.
