@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="Assets/ic_launcher.png" alt="VR-Rooter Logo" width="170" />
+<img src="Assets/ic_launcher.png" alt="Zako-Root Logo" width="170" />
 
-# VR-Rooter
+# Zako-Root
 
 **Meta Quest 3 / 3S & 2 Rooting Tool**
 
@@ -21,15 +21,15 @@
 - [Do's & Don'ts](#-dos--donts)
 - [Frequently Asked Questions](#-frequently-asked-questions)
 - [Troubleshooting](#-troubleshooting)
-- [Updating VR-Rooter](#-updating-vr-rooter)
+- [Updating Zako-Root](#-updating-zako-root)
 
 ---
 
 ## 📖 Overview
 
-> **VR-Rooter** is a lightweight, dedicated rooting utility built specifically for **Meta Quest 2, 3, and 3S** headsets.
+> **Zako-Root** is a lightweight, dedicated rooting utility built specifically for **Meta Quest 2, 3, and 3S** headsets.
 
-Instead of messing with complicated PC scripts or manual ADB commands, VR-Rooter streamlines the entire rooting process right on your headset in just a few taps.
+Instead of messing with complicated PC scripts or manual ADB commands, Zako-Root streamlines the entire rooting process right on your headset in just a few taps.
 
 ---
 
@@ -59,7 +59,7 @@ Instead of messing with complicated PC scripts or manual ADB commands, VR-Rooter
 Before you start rooting, make sure you have everything on this checklist ready:
 
 - [ ] A **Meta Quest 2**, **Meta Quest 3**, or **Meta Quest 3S** headset.
-- [ ] **VR-Rooter** and all required files downloaded from [Releases](../../releases).
+- [ ] **Zako-Root** and all required files downloaded from [Releases](../../releases).
 - [ ] **Mobile VR Station** installed on your Quest to sideload APKs directly on the headset (or another sideloading tool like SideQuest/ADB).
 - [ ] A decent battery charge before starting.
 
@@ -70,14 +70,14 @@ Before you start rooting, make sure you have everything on this checklist ready:
 Follow these steps in order to root your headset:
 
 ### `01` — Grab the Files
-Head to [Releases](../../releases) to download the latest **VR-Rooter** APK and any extra required files.
+Head to [Releases](../../releases) to download the latest **Zako-Root** APK and any extra required files.
 
-### `02` — Sideload VR-Rooter
-Install the **VR-Rooter** APK directly onto your Meta Quest 2, 3, or 3S using **Mobile VR Station** (or SideQuest/ADB).
+### `02` — Sideload Zako-Root
+Install the **Zako-Root** APK directly onto your Meta Quest 2, 3, or 3S using **Mobile VR Station** (or SideQuest/ADB).
 
 ### `03` — Run the Rooter
 1. Open your **App Library** on the Quest and switch the filter to **Unknown Sources**.
-2. Launch **VR-Rooter** and start the rooting process.
+2. Launch **Zako-Root** and start the rooting process.
 3. Wait for it to finish and follow any on-screen prompts.
 
 ---
@@ -88,9 +88,9 @@ Each piece of the setup has a specific job:
 
 | Component | Role |
 | :--- | :--- |
-| **Releases** | Hosts all required files, including **VR-Rooter** and updates. |
-| **Mobile VR Station** | Sideloads the **VR-Rooter** APK directly on your Quest headset. |
-| **VR-Rooter** | Roots your Meta Quest 2, 3, or 3S directly from the headset. |
+| **Releases** | Hosts all required files, including **Zako-Root** and updates. |
+| **Mobile VR Station** | Sideloads the **Zako-Root** APK directly on your Quest headset. |
+| **Zako-Root** | Roots your Meta Quest 2, 3, or 3S directly from the headset. |
 
 ---
 
@@ -98,7 +98,7 @@ Each piece of the setup has a specific job:
 
 | ✅ Do | ❌ Don't |
 | :--- | :--- |
-| Grab **VR-Rooter** and all files from official **Releases** | Download random unverified APKs elsewhere |
+| Grab **Zako-Root** and all files from official **Releases** | Download random unverified APKs elsewhere |
 | Use **Mobile VR Station** (or SideQuest/ADB) to sideload safely | Interrupt the rooting process mid-way |
 | Keep your headset charged before starting | Run the rooter on very low battery |
 
@@ -107,19 +107,19 @@ Each piece of the setup has a specific job:
 ## ❓ Frequently Asked Questions
 
 <details>
-<summary><b>Where do I get VR-Rooter?</b></summary>
+<summary><b>Where do I get Zako-Root?</b></summary>
 
 All required files are available on the [Releases](../../releases) page.
 </details>
 
 <details>
-<summary><b>Do I need a PC to sideload VR-Rooter?</b></summary>
+<summary><b>Do I need a PC to sideload Zako-Root?</b></summary>
 
 No. You can sideload the APK directly on your headset using **Mobile VR Station**.
 </details>
 
 <details>
-<summary><b>Does VR-Rooter work on Quest 2, 3, and 3S?</b></summary>
+<summary><b>Does Zako-Root work on Quest 2, 3, and 3S?</b></summary>
 
 Yes. Meta Quest 2, Meta Quest 3, and Meta Quest 3S are all supported.
 </details>
@@ -130,14 +130,14 @@ Yes. Meta Quest 2, Meta Quest 3, and Meta Quest 3S are all supported.
 
 | Issue | Likely Cause | Fix |
 | :--- | :--- | :--- |
-| **Can't find VR-Rooter** | Looking in the main Quest library | Open your App Library and switch the filter to **Unknown Sources** |
-| **Rooting didn't finish** | Process was interrupted or low battery | Charge your headset, restart **VR-Rooter**, and try again |
+| **Can't find Zako-Root** | Looking in the main Quest library | Open your App Library and switch the filter to **Unknown Sources** |
+| **Rooting didn't finish** | Process was interrupted or low battery | Charge your headset, restart **Zako-Root**, and try again |
 
 ---
 
-## 🔄 Updating VR-Rooter
+## 🔄 Updating Zako-Root
 
-To update to a newer version of **VR-Rooter**:
+To update to a newer version of **Zako-Root**:
 
 1. Download the newest release from the [Releases](../../releases) tab.
 2. Sideload the new APK over your existing installation using **Mobile VR Station** (or SideQuest/ADB).
