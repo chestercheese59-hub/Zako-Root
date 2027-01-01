@@ -4,10 +4,10 @@
 
 # Zako-Root
 
-**Meta Quest 3 / 3S & 2 Rooting Tool**
+**Meta Quest 3 / 3S & 2 Rooting Tool That Doesnt Brick Your Headset**
 
 </div>
-a
+
 ---
 
 ## 📑 Table of Contents
