@@ -6,11 +6,10 @@
 
 **Standalone, On-Device Rooting & Recovery Utility for Meta Quest 2, 3, and 3S**
 
-[![Latest Release](https://img.shields.io/github/v/release/justgillax/Zako-Root?style=for-the-badge&color=6e40c9&label=Release)](https://github.com/justgillax/Zako-Root/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/justgillax/Zako-Root/total?style=for-the-badge&color=238636&label=Downloads)](https://github.com/justgillax/Zako-Root/releases)
-[![Supported Headsets](https://img.shields.io/badge/Quest-2%20%7C%203%20%7C%203S-0082fb?style=for-the-badge&logo=meta)](https://github.com/justgillax/Zako-Root#-supported-hardware)
-[![Platform](https://img.shields.io/badge/Platform-Horizon%20OS%20(Android)-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/justgillax/Zako-Root)
-[![License](https://img.shields.io/github/license/justgillax/Zako-Root?style=for-the-badge&color=555555)](LICENSE)
+[![Release](https://img.shields.io/badge/Release-Latest-6e40c9?style=for-the-badge)](../../releases/latest)
+[![Supported Headsets](https://img.shields.io/badge/Quest-2%20%7C%203%20%7C%203S-0082fb?style=for-the-badge&logo=meta)](#-supported-hardware)
+[![Platform](https://img.shields.io/badge/Platform-Horizon%20OS%20(Android)-3ddc84?style=for-the-badge&logo=android&logoColor=white)](#-overview)
+[![Status](https://img.shields.io/badge/Status-Active-238636?style=for-the-badge)](../../releases)
 
 <p>
   <a href="#-quick-start">Quick Start</a> •
@@ -50,7 +49,7 @@
 
 ## 📖 Overview
 
-**Zako-Root** is a self-contained, standalone APK utility designed specifically for **Meta Quest 2, 3, and 3S** headsets running Horizon OS. 
+**Zako-Root** is a self-contained, standalone APK utility designed specifically for **Meta Quest 2, 3, and 3S** headsets running Horizon OS.
 
 Traditional rooting workflows require tethered PC scripts, multi-step ADB shell commands, and manual payload management. **Zako-Root** consolidates the entire execution pipeline into a lightweight, VR-optimized interface so you can manage root access directly inside your headset.
 
