@@ -4,10 +4,10 @@
 
 # Zako-Root
 
-**Standalone, On-Device Rooting & Recovery Utility for Meta Quest 2, 3, and 3S**
+**Standalone, On-Device Rooting & Recovery Utility for Meta Quest 2, 3, 3S, and Pro**
 
 [![Release](https://img.shields.io/badge/Release-Latest-6e40c9?style=for-the-badge)](../../releases/latest)
-[![Supported Headsets](https://img.shields.io/badge/Quest-2%20%7C%203%20%7C%203S-0082fb?style=for-the-badge&logo=meta)](#-supported-hardware)
+[![Supported Headsets](https://img.shields.io/badge/Quest-2%20%7C%203%20%7C%203S%20%7C%20Pro-0082fb?style=for-the-badge&logo=meta)](#-supported-hardware)
 [![Platform](https://img.shields.io/badge/Platform-Horizon%20OS%20(Android)-3ddc84?style=for-the-badge&logo=android&logoColor=white)](#-overview)
 [![Status](https://img.shields.io/badge/Status-Active-238636?style=for-the-badge)](../../releases)
 
@@ -32,8 +32,8 @@ Per-OTA offset profiles are built in; unknown builds are safely refused rather t
 
 ## Developers
 
-* **justarandomsaudiguy**
-* **Claude**
+- **justarandomsaudiguy**
+- **Claude**
 
 ---
 
