@@ -37,4 +37,4 @@ Per-OTA offset profiles are built in; unknown builds are safely refused rather t
 
 ---
 
-*Built from the ground up by the ZMC developers, with minor UI refinements assisted by AI and manually polished by the team.*
+*A Redux Version Of Tiramisu Built From The Ground Up By ZMC developers, with minor UI refinements assisted by AI and manually polished by the team.*
